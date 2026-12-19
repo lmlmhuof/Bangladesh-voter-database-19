@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fab"]={"fabida":[133169],"fabija":[347260],"fabiya":[652436,2764563,1321967,1632127],"fabon":[772066],"fabidatunonesa":[1463836],"fabeda":[2141059],"fabeja":[2254426],"fabila":[2686355],"fabesa":[3142168,3120076],"fabar":[3251247],"fabiha":[4298788,70],"fabiyana":[4298915,11169,1],"fabobin":[5110784],"fabisa":[5716631]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:atr"]={"atrer":[2115196],"atrima":[2411780],"atriafun":[2595000],"atriafunesa":[2595712,1844474],"atriakur":[3497759],"atri":[3537580],"atrimenesa":[3660910]};

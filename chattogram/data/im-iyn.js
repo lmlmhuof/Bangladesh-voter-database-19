@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iyn"]={"iyng":[1868085,1416766,1800050],"iyngma":[5022514,61288],"iyngnusing":[5110306]};

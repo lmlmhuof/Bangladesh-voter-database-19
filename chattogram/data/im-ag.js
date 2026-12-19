@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ag"]={"ag":[1100822,5059007]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tep"]={"tepamohud":[1470268],"tepu":[1743952,4477101,212740],"tepayet":[1864703],"tepar":[2212154],"tepari":[4282953],"tependr":[4593359,350122],"tepoti":[6371755]};

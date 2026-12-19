@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:psr"]={"psri":[3374369,269617,1245369]};

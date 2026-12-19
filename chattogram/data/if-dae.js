@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dae"]={"daekim":[3285618],"daem":[3565073,836242],"daes":[6178425]};

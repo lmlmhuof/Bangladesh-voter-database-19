@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:alk"]={"alkaderi":[1501987,679971,2246061,765805],"alkutubi":[1914731]};

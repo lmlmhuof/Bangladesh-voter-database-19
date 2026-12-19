@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iut"]={"iuthup":[4260761]};

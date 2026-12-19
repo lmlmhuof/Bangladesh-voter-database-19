@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:prt"]={"prtdut":[5383717,46097]};

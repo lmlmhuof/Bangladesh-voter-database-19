@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ofe"]={"ofeliya":[1420304,2195850]};

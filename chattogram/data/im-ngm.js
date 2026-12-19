@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ngm"]={"ngma":[5022817],"ngmakru":[5077332],"ngmapru":[5107751],"ngmin":[6380428,54762,140,1047]};

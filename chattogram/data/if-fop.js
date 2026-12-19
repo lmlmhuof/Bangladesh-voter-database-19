@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fop"]={"fopon":[243445,2016483,2357043],"fopul":[309629,3738003,2252163,6],"fopindr":[688184,4426664],"fopayet":[1487742],"fopojol":[2490552],"fopajulur":[3440117],"fopi":[3544840],"fopula":[4860873]};

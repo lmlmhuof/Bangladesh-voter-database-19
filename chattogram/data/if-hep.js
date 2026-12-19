@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hep"]={"hepaj":[113747,842,2425],"hepoju":[302916,103314,3971357],"hepajoter":[2695891,3050822],"hepajutur":[3695927,2254306],"hepajot":[5571692,47502],"hepajurer":[5612575],"hepajul":[5721636],"hepohit":[6038186],"hepas":[6258137]};

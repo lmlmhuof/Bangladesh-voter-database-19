@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pao"]={"paoyari":[325300,2510607,2104352],"paong":[1255480,506708,3261547,54446,5730],"paotari":[1685144,2840977],"paoram":[1704862],"paolino":[2184366],"paongpru":[5108084]};

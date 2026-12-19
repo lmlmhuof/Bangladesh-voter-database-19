@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ins"]={"insaf":[421203],"insap":[767842],"insin":[1795398]};

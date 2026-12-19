@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gfa"]={"gfar":[1110101,367009,178766,3267403]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gah"]={"gahon":[195404],"gahojani":[851838],"gahika":[1763386],"gahotri":[3254229],"gahem":[3485750],"gahere":[3976451],"gahara":[4219589],"gahar":[5530325],"gahini":[6435306]};

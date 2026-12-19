@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lef"]={"lefotenent":[404510],"lefoti":[437910],"lefaj":[900087,47395,788618,1630375,824973,41825,244357],"lefor":[2627861],"lefu":[3465220],"lefuti":[3643475],"lefajudin":[4313856],"lefotenjant":[4589314]};

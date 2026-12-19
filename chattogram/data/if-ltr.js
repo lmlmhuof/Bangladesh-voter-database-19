@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ltr"]={"ltrfur":[4926033]};

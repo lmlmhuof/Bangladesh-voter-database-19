@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rug"]={"ruga":[157123],"rugi":[1766719],"rugna":[3615249],"rugopoti":[3919711,2],"rugoban":[5146593],"rugona":[5206442],"rugay":[6435186]};

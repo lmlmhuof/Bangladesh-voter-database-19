@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ork"]={"orkojoti":[221367],"orkomoni":[6234771]};

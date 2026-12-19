@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rma"]={"rmatin":[4128419],"rmarma":[4168827,854427],"rmama":[6051748]};

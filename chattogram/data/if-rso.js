@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rso"]={"rsofikur":[785431],"rsorif":[961212,4976247],"rsodar":[1663434,702509],"rsorodar":[1811479],"rsoma":[1994361,214237,465440,796123,472675,217468,15884,2288301],"rsofiulah":[2097515],"rsofiul":[2526442],"rsondr":[2865762],"rsofikul":[4835627]};

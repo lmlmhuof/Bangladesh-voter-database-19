@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:imn"]={"imnurul":[3467755,1789301],"imng":[5078420]};

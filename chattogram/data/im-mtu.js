@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mtu"]={"mtura":[1544237,794],"mtu":[4008705]};

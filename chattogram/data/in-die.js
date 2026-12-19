@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:die"]={"diemimotiyaj":[1625336],"diem":[1926711,1842287,81647,366955],"dieisem":[2282138,3600206],"diedri":[3291436],"diemjomir":[4818847]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mbi"]={"mbiya":[3272052,1985245]};

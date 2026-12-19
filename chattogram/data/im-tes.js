@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tes"]={"tesura":[853611,843],"tesera":[880027],"tesi":[3116816,1858,410,205802,233316,1116,92339],"tesolam":[3968881],"tesonur":[4152579],"tesbori":[4915271]};

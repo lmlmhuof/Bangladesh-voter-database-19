@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ske"]={"skendar":[1809553],"sken":[3370492,838010]};

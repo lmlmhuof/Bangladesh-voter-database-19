@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:egr"]={"egres":[3670235,159]};

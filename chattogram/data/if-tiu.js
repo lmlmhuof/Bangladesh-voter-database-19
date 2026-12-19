@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tiu"]={"tiura":[775262]};

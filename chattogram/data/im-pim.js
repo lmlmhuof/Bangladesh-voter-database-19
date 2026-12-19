@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pim"]={"pimila":[1665135,4771835],"pimirng":[2241716],"pima":[4336779]};

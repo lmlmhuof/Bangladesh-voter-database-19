@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngs"]={"ngsa":[5958850,2]};

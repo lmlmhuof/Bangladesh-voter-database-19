@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uke"]={"ukendr":[482201],"ukemng":[5023440],"ukesing":[5024184]};

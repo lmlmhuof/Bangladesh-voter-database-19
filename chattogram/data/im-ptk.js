@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ptk"]={"ptki":[1431287],"ptku":[3369516]};

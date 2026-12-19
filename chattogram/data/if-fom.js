@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fom"]={"fomini":[285621,3169606,1576119],"fomiul":[888153,616840,343189,4365550],"fomomodi":[946767],"fomojur":[1208031],"fomindr":[1524025],"fomol":[1725400],"fom":[1809316,4462066],"fomim":[2482121],"fomind":[3614206],"fomudin":[4344882],"fomindrolal":[4350787],"fomihul":[4887644],"fomimudin":[5420316],"fomujula":[5526563]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:akl"]={"aklima":[2175722,4096494]};

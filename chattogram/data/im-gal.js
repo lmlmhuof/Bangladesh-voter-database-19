@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gal"]={"galo":[1407125,3880470],"galosamba":[1641725],"gali":[1765869,2398551,779032],"galoforas":[1793784],"gal":[2270916],"galoma":[2282486],"galiyajan":[2634253],"galapojan":[2653998],"galotaj":[2767765,1423648],"galap":[3084335],"galu":[4131471],"galoseher":[5803276],"galobahar":[6318801]};

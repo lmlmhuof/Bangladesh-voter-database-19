@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ijt"]={"ijt":[2452251,1518293,4,2,56255]};

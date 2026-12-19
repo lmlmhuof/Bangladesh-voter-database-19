@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:urf"]={"urfi":[3352273,365917],"urfiya":[3872011]};

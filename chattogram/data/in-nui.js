@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nui"]={"nuirin":[2323981]};

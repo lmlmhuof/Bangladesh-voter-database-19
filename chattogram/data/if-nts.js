@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nts"]={"ntsa":[4738982]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kie"]={"kiem":[3499990,49437,6593]};

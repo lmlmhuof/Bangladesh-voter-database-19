@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uth"]={"uthala":[297106,10596],"uthoya":[834862,894810,2754032,469835,57,124206,6043,69,25019],"uthan":[1137380],"uthothui":[1253773],"uthoyi":[1736858],"uthoyang":[2455799],"uthondr":[2730914],"uthen":[4310116],"uthafu":[4901878],"uthosing":[5024490,275],"uthoyasing":[5107639,2484],"utho":[5108929]};

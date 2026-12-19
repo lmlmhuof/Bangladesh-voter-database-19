@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pid"]={"pidungja":[2301458],"pidus":[6214501]};

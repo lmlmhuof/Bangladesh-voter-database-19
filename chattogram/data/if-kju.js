@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kju"]={"kjuila":[815096,1466343],"kju":[1881515,3061949,340698],"kjupru":[5284191,626375]};

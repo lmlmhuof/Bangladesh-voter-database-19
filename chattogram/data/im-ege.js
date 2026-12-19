@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ege"]={"egeta":[1143978,602,589]};

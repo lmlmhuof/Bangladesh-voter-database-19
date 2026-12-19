@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:soe"]={"soejan":[5967897,83]};

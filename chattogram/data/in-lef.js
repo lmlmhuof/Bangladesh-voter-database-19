@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lef"]={"lefotenjant":[405266,3216421],"lefur":[4550076]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lap"]={"lapru":[855297,4098441],"lapi":[1169406,555621,3004899,16099],"lapora":[2120307],"lapuri":[2331592],"lapaj":[5604644]};

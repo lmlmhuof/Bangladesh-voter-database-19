@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kua"]={"kuarng":[2377518,186],"kua":[2379531,1754,1633748,2421455]};

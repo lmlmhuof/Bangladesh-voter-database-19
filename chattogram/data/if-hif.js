@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hif"]={"hifoju":[369436,259,2231649,874883],"hifej":[427000,5661940],"hifojul":[1508244],"hifangsu":[3621469],"hifajotor":[3862231,1],"hifojur":[5114610]};

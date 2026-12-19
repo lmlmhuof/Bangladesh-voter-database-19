@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bof"]={"bofikul":[2424246]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mea"]={"meariful":[1608187],"measamt":[3454871]};

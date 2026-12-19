@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:adb"]={"adbiya":[2640463,89357]};

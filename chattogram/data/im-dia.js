@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dia"]={"dialoyara":[472732,312830]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rno"]={"rnok":[722455],"rnolota":[2404847]};

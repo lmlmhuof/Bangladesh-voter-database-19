@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ltb"]={"ltbeloyar":[2527300]};

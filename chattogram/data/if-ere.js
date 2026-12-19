@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ere"]={"eremon":[1255184,17,15],"erel":[3651978,1347,5721],"erediyar":[3652414],"erens":[3669872],"erek":[3998416],"ereye":[4943188]};

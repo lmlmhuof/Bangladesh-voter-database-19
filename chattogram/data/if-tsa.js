@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tsa"]={"tsarj":[459909,190762,3001630,487569,478133]};

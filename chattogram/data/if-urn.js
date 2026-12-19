@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:urn"]={"urng":[2095481,1574907]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pis"]={"pisbori":[285981],"pisokar":[352428],"pisota":[874733],"pisoni":[897991],"pisoti":[1247970,4692399],"pisora":[1561239],"pisar":[1755050],"pisuyara":[1785695],"pisirng":[2241671,362,72,135488],"pisi":[2377477,3147655,180274],"pisa":[2388604],"pisila":[2636970],"pisonamaj":[3483900],"pisobari":[4353217],"pisarani":[5670377]};

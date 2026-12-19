@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nte"]={"ntebra":[3382906],"nteba":[3382954,13622,236481],"ntebar":[3639799]};

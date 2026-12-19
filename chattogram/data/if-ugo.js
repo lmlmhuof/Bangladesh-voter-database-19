@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ugo"]={"ugodin":[1733272],"ugondr":[2279209,232470,5147],"ugond":[5579326,1192,693305],"ugont":[5579492,854233]};

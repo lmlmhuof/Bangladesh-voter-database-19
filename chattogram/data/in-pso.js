@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pso"]={"psoma":[2932800]};

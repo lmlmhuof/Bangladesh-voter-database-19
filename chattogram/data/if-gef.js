@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gef"]={"gefal":[210945],"gefoban":[1482206],"gefastor":[2178945],"geforan":[5710305]};

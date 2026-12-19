@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ink"]={"inkar":[218547,199118]};

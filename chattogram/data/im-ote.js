@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ote"]={"oteya":[1455824],"oterung":[3605372],"oten":[4252611,1422254,77262],"oter":[5616125],"otenonur":[5717045]};

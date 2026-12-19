@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eke"]={"ekeram":[123768,34502,28,4362729,116381],"eketun":[3367251],"ekemun":[3470127],"ekelonesa":[4300656],"eke":[4311012],"ekelas":[4599487],"eketur":[5636083],"eketin":[6398364]};

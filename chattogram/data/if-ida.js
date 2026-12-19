@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ida"]={"ida":[680469,596009,366868,531355,1499554],"idamin":[1416236],"idahok":[1463332],"idaris":[2284361],"idad":[4380069]};

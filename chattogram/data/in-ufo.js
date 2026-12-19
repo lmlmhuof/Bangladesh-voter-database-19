@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ufo"]={"ufofa":[1341545,4690291],"uforan":[2235183,384843],"ufotekar":[3358127,2998347],"ufosi":[3566223],"uforanul":[3909022]};

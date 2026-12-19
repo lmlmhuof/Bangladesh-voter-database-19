@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ger"]={"gera":[8716,753024,2889306],"gerend":[448995],"gerota":[651193],"geroti":[755115],"geroman":[1638724,2,3430,322606,121452,2073314,2,1321924],"gerosan":[1642158],"gerafatun":[2081784],"gerata":[3267661],"gereda":[3917601],"gerubala":[4279661],"gerobahar":[4698786],"geroda":[4746738],"gerendr":[4923483],"geri":[5044779]};

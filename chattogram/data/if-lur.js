@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lur"]={"lurtrfor":[955010],"luru":[1779949],"lur":[2328008,2295033],"lurendr":[3660717]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sko"]={"skorosboti":[1641568,2243895,1],"skorodoni":[1683730],"skoyar":[2931361],"skolastika":[3653881]};

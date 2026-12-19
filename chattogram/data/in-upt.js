@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:upt"]={"upti":[1261260,2114267,2054187]};

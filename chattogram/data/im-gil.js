@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gil"]={"gilosora":[405279,2744267],"gilosesuyar":[524462],"gilosoyar":[760997,4,2,2665],"gil":[763044],"gilas":[2235748],"gilojar":[3181204],"gila":[3239876],"gilu":[3548861],"gilomi":[3640009],"gili":[4150748],"gilosoyora":[4758210],"gilosoba":[4759386],"gilomos":[5847707],"gilobala":[6291789]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hui"]={"huitoli":[1488966,131,188,9343,929,948],"huila":[4069677]};

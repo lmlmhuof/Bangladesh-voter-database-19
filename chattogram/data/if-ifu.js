@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ifu"]={"iful":[986021,101,56615,65924,3468]};

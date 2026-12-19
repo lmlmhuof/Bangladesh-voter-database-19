@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bna"]={"bna":[5526311,152619]};

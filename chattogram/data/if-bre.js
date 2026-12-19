@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bre"]={"brejendr":[432731,4616438],"brejohori":[733573,2004387],"brejondr":[741206,3921328],"bren":[877059],"brendr":[1106150,2280472],"brejo":[2241709],"brerojon":[2784305],"brej":[3645915,506165],"breju":[4549575]};

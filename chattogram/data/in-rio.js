@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rio"]={"rioyana":[103811],"rion":[662071,1033860,1388942],"rioyaj":[731908],"rio":[2592561],"rioyal":[2814718],"riona":[3636666],"riosa":[4108804],"rioyayet":[4368159],"rioyan":[6101963]};

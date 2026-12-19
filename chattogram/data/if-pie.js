@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pie"]={"piel":[834832,2819386],"pie":[1569805],"piembigel":[3557408],"pien":[3604781],"pienribero":[3604787],"piesgomej":[3639586]};

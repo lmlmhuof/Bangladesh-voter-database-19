@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tsr"]={"tsri":[2035753,1009525,481219,1283731]};

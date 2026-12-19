@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kni"]={"kni":[3634880,2805529]};

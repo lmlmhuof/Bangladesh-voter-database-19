@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:usp"]={"uspa":[19561,1077908,1149211],"uspi":[2685791,1817241],"uspita":[3091333]};

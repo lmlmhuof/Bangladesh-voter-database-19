@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:utn"]={"utngomoni":[1652149],"utn":[3950081]};

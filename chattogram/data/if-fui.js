@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fui"]={"fuilj":[259837],"fuilja":[4280488],"fuipng":[5023467],"fuila":[5478358]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dpi"]={"dpike":[5355386]};

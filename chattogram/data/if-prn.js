@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:prn"]={"prngkin":[1406066],"prng":[1479140]};

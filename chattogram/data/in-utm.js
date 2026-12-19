@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:utm"]={"utmol":[217941],"utmoy":[981085]};

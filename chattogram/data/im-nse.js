@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nse"]={"nseholota":[1107836,463629],"nseh":[1264966,2348633],"nsela":[1523786],"nsehobala":[4098534,662460]};

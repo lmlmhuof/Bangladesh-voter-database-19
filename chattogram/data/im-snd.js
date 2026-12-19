@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:snd"]={"sndra":[1063408],"sndobala":[1641748],"sndrotara":[3402541],"sndr":[3613178,633943],"snd":[6370208]};

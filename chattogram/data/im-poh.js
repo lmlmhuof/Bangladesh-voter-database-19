@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:poh"]={"pohis":[231874],"pohorer":[302171],"pohoren":[386710],"pohor":[885053,3706285],"pohoru":[1398579,2],"pohela":[1675600,3673386,1070567],"pohora":[1914585,501178,2364220],"poheli":[1954310,2806929,119,61,80,4108],"poharang":[2125238],"pohori":[3142695],"pohinesa":[3365189],"pohila":[3418973,913640],"poherunonesa":[4693586]};

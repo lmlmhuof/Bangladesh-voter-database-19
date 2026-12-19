@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bpa"]={"bpal":[5559795]};

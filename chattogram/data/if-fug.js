@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fug"]={"fuges":[1926658],"fug":[2359376]};

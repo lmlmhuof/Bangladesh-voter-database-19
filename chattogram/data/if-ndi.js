@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ndi"]={"ndi":[2370204,1867634,183241]};

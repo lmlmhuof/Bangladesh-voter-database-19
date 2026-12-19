@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ajm"]={"ajmsoyod":[524319],"ajm":[2806768,735347,82739,809,619159,164883]};

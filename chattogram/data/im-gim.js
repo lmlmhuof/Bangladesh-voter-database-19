@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gim"]={"gima":[2052192,1498095]};

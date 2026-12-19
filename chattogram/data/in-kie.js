@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kie"]={"kiem":[2628295,861830],"kiesemfoyejur":[4833826]};

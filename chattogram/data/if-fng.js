@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fng"]={"fngtha":[1763317],"fngkor":[5997619]};

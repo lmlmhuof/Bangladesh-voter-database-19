@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:emr"]={"emrofikul":[2707529],"emran":[5618416,654104]};

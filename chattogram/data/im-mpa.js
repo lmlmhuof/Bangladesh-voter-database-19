@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mpa"]={"mpa":[189777,5002868],"mpand":[5408509]};

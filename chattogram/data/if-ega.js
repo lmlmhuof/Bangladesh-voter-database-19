@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ega"]={"egalam":[5250276]};

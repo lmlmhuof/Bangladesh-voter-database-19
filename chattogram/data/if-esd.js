@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:esd"]={"esdot":[1342220],"esdiabu":[1624100]};

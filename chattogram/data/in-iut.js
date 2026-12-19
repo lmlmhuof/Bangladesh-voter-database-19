@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iut"]={"iutopiya":[4887332],"iuti":[5244500]};

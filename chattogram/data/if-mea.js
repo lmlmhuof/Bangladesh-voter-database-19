@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mea"]={"meang":[1767805],"mear":[2119737,3583825],"mea":[6368864]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jep"]={"jepolin":[2426,101],"jepondr":[161904],"jepuliyan":[796232,312],"jepes":[5659266],"jepal":[5800192]};

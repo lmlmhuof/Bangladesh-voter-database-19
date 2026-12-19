@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rou"]={"rouf":[2608613,1512223]};

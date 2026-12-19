@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tet"]={"tetambor":[1483281,304754],"tetu":[1858841,755085],"teton":[3496215],"tetandrolal":[4272167],"tetumbor":[4743442]};

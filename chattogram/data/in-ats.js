@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ats"]={"atsi":[1744371]};

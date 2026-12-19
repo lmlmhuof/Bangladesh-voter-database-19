@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:iks"]={"iksosing":[1742959],"iksasing":[5024384]};

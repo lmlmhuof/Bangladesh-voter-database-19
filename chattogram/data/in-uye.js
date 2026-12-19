@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uye"]={"uyesing":[5023755,1201],"uyenu":[5109500,232],"uyepru":[5109636]};

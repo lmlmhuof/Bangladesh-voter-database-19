@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rpr"]={"rpromod":[2088862,1385080,27]};

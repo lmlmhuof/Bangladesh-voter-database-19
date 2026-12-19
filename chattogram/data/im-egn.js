@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:egn"]={"egnes":[2940831,892,518957,201391]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fub"]={"fubomoti":[18172],"fubiti":[668495],"fubu":[2058353],"fubumala":[3089316],"fubur":[3321861,48684],"fubi":[4327705],"fububala":[4403392],"fubuni":[4684230],"fubona":[6067557],"fubiya":[6186108]};

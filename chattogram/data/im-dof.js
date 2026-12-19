@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dof"]={"dofura":[3675607,2295104,2],"dofadar":[5067637]};

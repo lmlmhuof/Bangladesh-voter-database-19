@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sto"]={"stop":[1392419],"ston":[3328316],"stojol":[5025048],"stos":[5661434,338020]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ioy"]={"ioyana":[4284260,128953],"ioyaj":[4412851]};

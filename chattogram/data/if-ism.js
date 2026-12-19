@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ism"]={"ism":[3438875,2616980]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:osk"]={"oskini":[1609313],"oskandor":[1810594]};

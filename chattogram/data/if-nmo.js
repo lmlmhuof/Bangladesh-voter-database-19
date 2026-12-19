@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nmo"]={"nmorda":[1070676]};

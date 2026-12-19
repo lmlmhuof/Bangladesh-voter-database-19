@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:itr"]={"itrat":[2610923],"itriatul":[4825102]};

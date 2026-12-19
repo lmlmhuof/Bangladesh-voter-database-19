@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:itf"]={"itfat":[1084993,115445,4607378],"itfa":[3042869],"itfor":[5065798]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tes"]={"tesendr":[1452643],"tesem":[1665923],"tesondr":[2256330,126174],"tesa":[3616746],"tesoram":[4068545],"tesbor":[4411207]};

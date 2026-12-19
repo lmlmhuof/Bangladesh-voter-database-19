@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yng"]={"yngsi":[4943111],"yngbng":[5077367],"yngma":[5077789,26,6117,1114],"yngba":[5078246]};

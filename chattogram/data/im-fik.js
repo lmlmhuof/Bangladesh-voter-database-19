@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fik"]={"fikar":[603015],"fikoru":[869043],"fiki":[909894,904480],"fikimon":[1726271],"fika":[1851707],"fikoriya":[4246526,30304],"fikeli":[5370916],"fikoraja":[5672768]};

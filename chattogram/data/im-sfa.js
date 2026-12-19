@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sfa"]={"sfa":[1330960,2180104]};
